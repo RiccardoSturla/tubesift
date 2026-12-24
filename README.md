@@ -3,7 +3,7 @@
 Find every video of a YouTube channel on a topic, and get the links ready to paste into Gemini Notebook.
 
 ```console
-$ tubesift channel @safariumano -t giappone -t japan --descriptions --min-minutes 4
+$ tubesift channel safariumano -t giappone -t japan --descriptions --min-minutes 4
 ```
 
 ## Why
@@ -30,7 +30,7 @@ tubesift reads the key from the `YOUTUBE_API_KEY` environment variable. Choose o
 cp .env.example .env
 ```
 
-Add `--env-file .env` to each command, for example `uv run --env-file .env tubesift channel @safariumano -t giappone`. Git ignores this file, so the key cannot be committed by mistake.
+Add `--env-file .env` to each command, for example `uv run --env-file .env tubesift channel safariumano -t giappone`. Git ignores this file, so the key cannot be committed by mistake.
 
 **In the terminal, until you close it.**
 
@@ -51,12 +51,14 @@ Add `--env-file .env` to each command, for example `uv run --env-file .env tubes
 
 | I want | Command |
 |---|---|
-| A channel's videos on a topic | `uv run tubesift channel @safariumano -t giappone` |
-| Any of several words | `uv run tubesift channel @safariumano -t giappone -t japan -t "mount fuji"` |
+| A channel's videos on a topic | `uv run tubesift channel safariumano -t giappone` |
+| Any of several words | `uv run tubesift channel safariumano -t giappone -t japan -t "mount fuji"` |
 | To look in the descriptions too | add `--descriptions` |
 | A table to check by eye | add `-f csv -o japan.csv` |
 | No Shorts | add `--min-minutes 4` |
 | Videos from all of YouTube | `uv run tubesift search "things to see in Japan" --limit 30` |
+
+The channel can be a handle, a channel id or a link. Write the handle without the `@`, or put it in quotes (`'@safariumano'`): PowerShell drops a word that starts with `@`.
 
 Use the words that the channel uses: Balini's videos are in Italian, so the main one is `giappone`, Italian for Japan.
 

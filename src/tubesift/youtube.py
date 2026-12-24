@@ -44,7 +44,7 @@ def channel_filter(channel: str) -> dict[str, str]:
             name = parts[0]
         else:
             raise YouTubeError(
-                f"No channel in {channel!r}. Use its handle, such as @GoogleDevelopers."
+                f"No channel in {channel!r}. Use its handle, such as GoogleDevelopers."
             )
     if _CHANNEL_ID.fullmatch(name):
         return {"id": name}

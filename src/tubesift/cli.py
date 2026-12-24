@@ -80,7 +80,7 @@ def _parser() -> argparse.ArgumentParser:
     channel = commands.add_parser(
         "channel", parents=[shared], help="search all the videos of one channel"
     )
-    channel.add_argument("channel", help="handle, id or link, such as @GoogleDevelopers")
+    channel.add_argument("channel", help="handle without the @, id or link, such as GoogleDevelopers")
     channel.add_argument(
         "-t",
         "--topic",
