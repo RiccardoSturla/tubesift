@@ -1,0 +1,40 @@
+[project]
+name = "tubesift"
+version = "0.1.0"
+description = "Find every video of a YouTube channel on a topic, ready to paste into Gemini Notebook"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Riccardo Sturla" }]
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.28"]
+
+[project.scripts]
+tubesift = "tubesift.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "I", "B", "UP", "D", "DTZ", "RUF"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error"]
+
+[dependency-groups]
+dev = ["mypy>=1.18", "pytest>=8.4", "ruff>=0.14"]

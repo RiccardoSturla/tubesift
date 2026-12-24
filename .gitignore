@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# API key and results
+.env
+/output/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
