@@ -6,8 +6,13 @@ __pycache__/
 .ruff_cache/
 dist/
 
-# API key and results
+# API key
 .env
+
+# Results saved with --output in the project folder
+/*.csv
+/*.json
+/*.txt
 /output/
 
 # Editors
