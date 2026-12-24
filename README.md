@@ -3,12 +3,14 @@
 Find every video of a YouTube channel on a topic, and get the links ready to paste into Gemini Notebook.
 
 ```console
-$ tubesift channel @safariumano -t giappone -t tokyo -t kyoto --min-minutes 4
+$ tubesift channel @safariumano -t giappone -t japan --descriptions --min-minutes 4
 ```
 
 ## Why
 
-I was planning a trip to Japan and wanted to know which places a travel YouTuber had been to. [Gemini Notebook](https://support.google.com/gemininotebook/answer/16215270) can answer questions about YouTube videos and cite them, but it needs the links, and the channel has years of videos. tubesift does that part: it reads the whole channel, keeps the videos on the topic and groups the links by how many a free notebook can hold.
+I was looking for things to see in Japan, and I wanted to start from the places visited by [Nicolò Balini](https://www.youtube.com/@safariumano), an Italian travel YouTuber also known as Human Safari. [Gemini Notebook](https://support.google.com/gemininotebook/answer/16215270) can answer questions about YouTube videos, but it needs their links, and his channel has more than a thousand videos.
+
+tubesift does that part. It reads the whole channel, keeps the videos on the topic and groups the links by how many a free notebook can hold. After that, I can ask the notebook where he went and what he recommends. It works with any channel and any topic.
 
 ## Set up
 
@@ -22,18 +24,21 @@ I was planning a trip to Japan and wanted to know which places a travel YouTuber
 | I want | Command |
 |---|---|
 | A channel's videos on a topic | `uv run tubesift channel @safariumano -t giappone` |
-| Any of several words | `uv run tubesift channel @safariumano -t giappone -t tokyo -t "monte fuji"` |
+| Any of several words | `uv run tubesift channel @safariumano -t giappone -t japan -t "mount fuji"` |
+| To look in the descriptions too | add `--descriptions` |
 | A table to check by eye | add `-f csv -o japan.csv` |
 | No Shorts | add `--min-minutes 4` |
-| Videos from all of YouTube | `uv run tubesift search "cosa vedere in Giappone" --limit 30` |
+| Videos from all of YouTube | `uv run tubesift search "things to see in Japan" --limit 30` |
+
+Use the words that the channel uses: Balini's videos are in Italian, so the main one is `giappone`, Italian for Japan.
 
 Then open a notebook, add a source, choose YouTube and paste the links.
 
 ## How it works
 
 - **It reads the channel's uploads playlist instead of searching it.** The playlist is complete. It is also cheap: a channel with 1,000 videos takes 41 requests out of the [10,000 free ones a day](https://developers.google.com/youtube/v3/determine_quota_cost), while searches have a separate limit of 100 a day.
-- **It matches whole words in titles and tags**, ignoring case and accents. `roma` does not find `panorama`, and `kyoto` finds `Kyōto`. The CSV says which word selected each video and where.
-- **Descriptions are off by default.** Channels often repeat the same links under every video, which would bring in videos about something else. `--descriptions` turns them on.
+- **It matches whole words in titles and tags**, ignoring case and accents. `rome` does not find `Jerome`, and `kyoto` finds `Kyōto`. The CSV says which word selected each video and where.
+- **Descriptions are searched only with `--descriptions`.** Some channels need it: Balini often writes "giappone" or "japan" in the description and not in the title. Others repeat the same links under every video, which brings in videos about something else. The CSV column `found_in` shows which videos to check.
 
 ## Limits
 
