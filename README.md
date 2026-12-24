@@ -16,8 +16,36 @@ tubesift does that part. It reads the whole channel, keeps the videos on the top
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/).
 2. Get a free key for the YouTube Data API. In the [Google Cloud console](https://console.cloud.google.com/), create a project, enable **YouTube Data API v3**, then create an API key under **Credentials**. Restrict the key to that API.
-3. Put the key in the `YOUTUBE_API_KEY` environment variable. Never commit it.
-4. Download this repository and run `uv run tubesift --help` in its folder.
+3. Download this repository and open a terminal in its folder.
+4. Save the key in one of the ways below.
+5. Run `uv run tubesift --help`. The first time, uv creates the virtual environment in `.venv` and installs everything, so there is nothing to activate.
+
+### Save the key
+
+tubesift reads the key from the `YOUTUBE_API_KEY` environment variable. Choose one way to set it:
+
+**In a `.env` file.** This works the same on every system. Copy the example, then open `.env` in an editor and paste your key after the `=`:
+
+```console
+cp .env.example .env
+```
+
+Add `--env-file .env` to each command, for example `uv run --env-file .env tubesift channel @safariumano -t giappone`. Git ignores this file, so the key cannot be committed by mistake.
+
+**In the terminal, until you close it.**
+
+| System | Command |
+|---|---|
+| Windows (PowerShell) | `$env:YOUTUBE_API_KEY = "your-key"` |
+| macOS and Linux | `export YOUTUBE_API_KEY="your-key"` |
+
+**For good.** Open a new terminal afterwards.
+
+| System | Command |
+|---|---|
+| Windows (PowerShell) | `[Environment]::SetEnvironmentVariable("YOUTUBE_API_KEY", "your-key", "User")` |
+| macOS (zsh) | `echo 'export YOUTUBE_API_KEY="your-key"' >> ~/.zshrc` |
+| Linux (bash) | `echo 'export YOUTUBE_API_KEY="your-key"' >> ~/.bashrc` |
 
 ## Use
 
