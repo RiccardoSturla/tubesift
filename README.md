@@ -39,14 +39,6 @@ Add `--env-file .env` to each command, for example `uv run --env-file .env tubes
 | Windows (PowerShell) | `$env:YOUTUBE_API_KEY = "your-key"` |
 | macOS and Linux | `export YOUTUBE_API_KEY="your-key"` |
 
-**For good.** Open a new terminal afterwards.
-
-| System | Command |
-|---|---|
-| Windows (PowerShell) | `[Environment]::SetEnvironmentVariable("YOUTUBE_API_KEY", "your-key", "User")` |
-| macOS (zsh) | `echo 'export YOUTUBE_API_KEY="your-key"' >> ~/.zshrc` |
-| Linux (bash) | `echo 'export YOUTUBE_API_KEY="your-key"' >> ~/.bashrc` |
-
 ## Use
 
 | I want | Command |
