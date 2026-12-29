@@ -6,32 +6,144 @@
     <title>tubesift</title>
     <meta
       name="description"
-      content="Find every video of a YouTube channel on a topic, ready for Gemini Notebook"
+      content="Find every video of a YouTube channel on a topic, and get the links ready to paste into Gemini Notebook."
     />
+    <meta property="og:title" content="tubesift" />
+    <meta
+      property="og:description"
+      content="Sift a YouTube channel down to one topic, and take the links to Gemini Notebook."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://riccardosturla.github.io/tubesift/" />
+    <meta property="og:image" content="https://riccardosturla.github.io/tubesift/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#d3222a" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.16.0/build/stlite.css"
     />
+    <style>
+      /* The first screen looks like the app, so that nothing jumps when Python is ready */
+      @font-face {
+        font-family: Gabarito;
+        src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/gabarito@6.0.0/files/gabarito-latin-wght-normal.woff2");
+        font-weight: 400 900;
+      }
+      @font-face {
+        font-family: Figtree;
+        src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@6.0.0/files/figtree-latin-wght-normal.woff2");
+        font-weight: 300 900;
+      }
+      body { margin: 0; background: #d3222a; }
+      #wait {
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        display: grid;
+        align-content: center;
+        gap: 24px;
+        padding: 24px max(20px, calc((100% - 1200px) / 2));
+        background: #d3222a;
+        color: #fff;
+        font: 400 17px/1.5 Figtree, sans-serif;
+        transition: opacity 0.4s;
+      }
+      #wait.done { opacity: 0; pointer-events: none; }
+      #wait h1 {
+        margin: 0;
+        max-width: 9em;
+        text-wrap: balance;
+        font: 700 clamp(34px, 4.6vw, 54px) / 1.02 Gabarito, "Trebuchet MS", sans-serif;
+        letter-spacing: -0.02em;
+      }
+      #wait p { margin: 0; max-width: 56ch; }
+      #status { font-weight: 600; }
+      /* stlite says here what it is doing. The page repeats it in its own way */
+      .Toastify { display: none; }
+      #holes { display: flex; flex-wrap: wrap; gap: 12px; }
+      #holes i { width: 20px; height: 20px; border-radius: 50%; background: #8f1218; transition: background 0.3s; }
+      #holes i.on { background: #fff; }
+    </style>
   </head>
   <body>
-    <noscript>tubesift runs in the browser and needs JavaScript.</noscript>
+    <div id="wait">
+      <h1>Sift a channel down to one topic</h1>
+      <div id="holes" aria-hidden="true"></div>
+      <p role="status" id="status">Opening the page.</p>
+      <p>
+        There is no server: Python runs in your browser. The first visit downloads it, which can take
+        a minute or more on a slow connection. After that, it opens in about ten seconds.
+      </p>
+      <noscript>tubesift runs in the browser and needs JavaScript.</noscript>
+    </div>
     <div id="root"></div>
     <!-- stlite runs Streamlit in the browser, so the app needs no server -->
     <script type="module">
-      import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.16.0/build/stlite.js";
+      const wait = document.getElementById("wait");
+      const status = document.getElementById("status");
+      const holes = document.getElementById("holes");
+      const COUNT = 60;
+      holes.innerHTML = "<i></i>".repeat(COUNT);
 
-      // Written by build.sh: the app, the package and the example, when there is one
-      const paths = await (await fetch("files.json")).json();
-      mount(
-        {
-          requirements: ["httpx"],
-          entrypoint: "app.py",
-          files: Object.fromEntries(
-            paths.map((path) => [path, { url: new URL(path, location.href).href }]),
-          ),
-        },
-        document.getElementById("root"),
-      );
+      // Each step says how full the sieve is when the step ends
+      const STEPS = [
+        ["Loading Pyodide", "Downloading Python", 0.4],
+        ["Installing packages", "Installing Streamlit", 0.8],
+        ["Loading Streamlit", "Starting the app", 1],
+      ];
+      let share = 0;
+      let goal = 0.05;
+      const filling = setInterval(() => {
+        const said = document.querySelector(".Toastify")?.textContent.toLowerCase() ?? "";
+        const step = STEPS.findLast(([words]) => said.includes(words.toLowerCase()));
+        if (step && status.textContent !== `${step[1]}…`) {
+          status.textContent = `${step[1]}…`;
+          goal = step[2];
+        }
+        // Slower and slower towards the end of the step, because its length is not known
+        share += (goal - share) * 0.02;
+        [...holes.children].forEach((hole, n) => hole.classList.toggle("on", n < share * COUNT));
+      }, 200);
+
+      function ready() {
+        clearInterval(filling);
+        wait.classList.add("done");
+        setTimeout(() => wait.remove(), 500);
+      }
+      const watcher = new MutationObserver(() => {
+        if (document.querySelector(".st-key-foot, #root [data-testid='stException']")) {
+          watcher.disconnect();
+          ready();
+        }
+      });
+      watcher.observe(document.getElementById("root"), { childList: true, subtree: true });
+
+      try {
+        const [{ mount }, addresses] = await Promise.all([
+          import("https://cdn.jsdelivr.net/npm/@stlite/browser@1.16.0/build/stlite.js"),
+          // Written by build.py: where to find each file that Python needs
+          fetch("files.json").then((answer) => answer.json()),
+        ]);
+        mount(
+          {
+            requirements: ["httpx"],
+            entrypoint: "app.py",
+            files: Object.fromEntries(
+              Object.entries(addresses).map(([path, address]) => [
+                path,
+                { url: new URL(address, location.href).href },
+              ]),
+            ),
+          },
+          document.getElementById("root"),
+        );
+      } catch (error) {
+        console.error(error);
+        clearInterval(filling);
+        status.textContent = "The app could not be downloaded. Check the connection and reload the page.";
+      }
     </script>
   </body>
 </html>

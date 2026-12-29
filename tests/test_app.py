@@ -12,9 +12,12 @@ from tubesift.youtube import YouTubeClient, YouTubeError
 APP = str(Path(__file__).parent.parent / "app.py")
 NOW = datetime(2026, 5, 1, tzinfo=UTC)
 
+Reply = Callable[..., list[Video]]
 
-def video(number: int, title: str) -> Video:
-    return Video(f"v{number}", title, "Channel", NOW, timedelta(minutes=10), "Text", ("tag",))
+
+def video(number: int, title: str, minutes: int = 10) -> Video:
+    length = timedelta(minutes=minutes)
+    return Video(f"v{number}", title, "Channel", NOW, length, "Text", ("tag",))
 
 
 @pytest.fixture
@@ -27,66 +30,93 @@ def links(app: AppTest) -> list[str]:
     return [line for block in app.code for line in block.value.splitlines()]
 
 
-def ask(app: AppTest, channel: str) -> AppTest:
-    app.text_input[1].input(channel)
-    app.text_input[2].input("secret")
+def go_to(app: AppTest, where: str) -> AppTest:
+    app.segmented_control(key="where").set_value(where).run()
+    return app
+
+
+def ask(app: AppTest, field: str, text: str, key: str = "secret") -> AppTest:
+    app.text_input(key=field).input(text)
+    app.text_input(key="key").input(key)
     return app.button[0].click().run()
-
-
-def answer(
-    monkeypatch: pytest.MonkeyPatch, reply: Callable[[YouTubeClient, str], list[Video]]
-) -> None:
-    monkeypatch.setattr(YouTubeClient, "channel_videos", reply)
 
 
 def test_the_example_opens_with_results(app: AppTest) -> None:
     assert not app.exception
-    assert len(links(app)) == 9  # Ten videos about Japan, and one is a Short
+    assert len(links(app)) == 15  # Seventeen videos about Japan, and two are Shorts
 
 
 def test_filters_change_the_links(app: AppTest) -> None:
-    app.toggle(key="example-descriptions").set_value(False).run()
-    assert len(links(app)) == 2
-    app.slider(key="example-minutes").set_value(0).run()
-    assert len(links(app)) == 3
-    app.text_input(key="example-topic").input("nothing like this").run()
+    app.slider(key="minutes").set_value(0).run()
+    assert len(links(app)) == 17
+    app.pills(key="example-places").set_value(["title"]).run()
+    assert 0 < len(links(app)) < 17
+    app.multiselect(key="example-words").set_value(["nothing like this"]).run()
     assert not links(app)
+    assert len(app.info) == 1
     assert not app.exception
 
 
+def test_the_order_of_the_links_can_change(app: AppTest) -> None:
+    newest = links(app)
+    app.selectbox(key="order-0").set_value("Oldest first").run()
+    assert links(app) == newest[::-1]
+
+
 def test_links_are_split_by_notebook(app: AppTest) -> None:
-    app.number_input(key="example-batch").set_value(4).run()
-    assert [len(block.value.splitlines()) for block in app.code] == [4, 4, 1]
+    app.number_input(key="size").set_value(6).run()
+    assert [len(block.value.splitlines()) for block in app.code] == [6, 6, 3]
 
 
-def test_a_search_reads_youtube_once(app: AppTest, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_videos_left_out_by_hand_lose_their_link(app: AppTest) -> None:
+    first = links(app)[0]
+    app.session_state["dropped"] = {first.partition("v=")[2]}
+    app.run()
+    assert len(links(app)) == 14
+    assert first not in links(app)
+
+
+def test_a_channel_is_read_once(app: AppTest, monkeypatch: pytest.MonkeyPatch) -> None:
     asked: list[str] = []
 
-    def reply(_: YouTubeClient, channel: str) -> list[Video]:
+    def reply(_: YouTubeClient, channel: str, progress: Callable[[int, int], None]) -> list[Video]:
         asked.append(channel)
+        progress(0, 2)
         return [video(1, "Japan"), video(2, "Peru")]
 
-    answer(monkeypatch, reply)
-    ask(app, "someone")
-    app.text_input(key="channel-topic").input("peru").run()
-    assert links(app)[-1].endswith("v2")
-    app.text_input(key="channel-topic").input("japan, peru").run()
-    assert [link[-2:] for link in links(app)[-2:]] == ["v1", "v2"]
+    monkeypatch.setattr(YouTubeClient, "channel_videos", reply)
+    ask(go_to(app, "Any channel"), "channel", " someone ")
+    assert not links(app)
+    app.multiselect(key="channel-words").set_value(["peru"]).run()
+    assert [link[-2:] for link in links(app)] == ["v2"]
+    app.multiselect(key="channel-words").set_value(["peru", "japan"]).run()
+    assert [link[-2:] for link in links(app)] == ["v1", "v2"]
     assert asked == ["someone"]
 
 
+def test_a_search_keeps_the_order_of_youtube(app: AppTest, monkeypatch: pytest.MonkeyPatch) -> None:
+    def reply(_: YouTubeClient, query: str) -> list[Video]:
+        return [video(1, query, 5), video(2, "Short", 1), video(3, "Long", 60)]
+
+    monkeypatch.setattr(YouTubeClient, "search", reply)
+    ask(go_to(app, "All of YouTube"), "query", "japan")
+    assert [link[-2:] for link in links(app)] == ["v1", "v3"]
+    app.selectbox(key="order-1").set_value("Longest first").run()
+    assert [link[-2:] for link in links(app)] == ["v3", "v1"]
+
+
 def test_errors_from_youtube_are_shown(app: AppTest, monkeypatch: pytest.MonkeyPatch) -> None:
-    def reply(_: YouTubeClient, channel: str) -> list[Video]:
+    def reply(_: YouTubeClient, channel: str, progress: object) -> list[Video]:
         raise YouTubeError(f"No channel found for {channel!r}.")
 
-    answer(monkeypatch, reply)
-    ask(app, "nobody")
+    monkeypatch.setattr(YouTubeClient, "channel_videos", reply)
+    ask(go_to(app, "Any channel"), "channel", "nobody")
     assert [error.value for error in app.error] == ["No channel found for 'nobody'."]
+    assert not app.exception
 
 
-def test_a_search_needs_a_key(app: AppTest) -> None:
-    app.text_input[1].input("someone")
-    app.button[0].click().run()
+def test_a_channel_needs_a_key(app: AppTest) -> None:
+    ask(go_to(app, "Any channel"), "channel", "someone", key="")
     assert len(app.warning) == 1
 
 

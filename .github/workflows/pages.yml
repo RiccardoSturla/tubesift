@@ -34,7 +34,7 @@ jobs:
           else
             echo "::notice::No YOUTUBE_API_KEY secret, so the site shows the invented videos."
           fi
-      - run: sh site/build.sh
+      - run: python3 site/build.py
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

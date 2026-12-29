@@ -3,244 +3,1507 @@
  "videos": [
   {
    "id": "sample-000",
-   "title": "Un tramonto in 20 secondi",
+   "title": "Mongolia: living with nomads",
    "channel": "Sample Travels",
-   "published_at": "2026-12-27T10:00:00+00:00",
-   "seconds": 24,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-12-12T10:00:00+00:00",
+   "seconds": 1855,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-001",
-   "title": "Tre giorni a Lisbona",
+   "title": "Utah: five parks, five days",
    "channel": "Sample Travels",
-   "published_at": "2026-12-11T10:00:00+00:00",
-   "seconds": 1020,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-11-28T10:00:00+00:00",
+   "seconds": 1783,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-002",
-   "title": "Islanda: il giro completo in camper",
+   "title": "Venice at 5 in the morning",
    "channel": "Sample Travels",
-   "published_at": "2026-11-27T10:00:00+00:00",
-   "seconds": 1860,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-11-22T10:00:00+00:00",
+   "seconds": 618,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-003",
-   "title": "Il deserto dell'Oman",
+   "title": "Kerala on a houseboat",
    "channel": "Sample Travels",
-   "published_at": "2026-11-11T10:00:00+00:00",
-   "seconds": 1440,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-11-08T10:00:00+00:00",
+   "seconds": 972,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-004",
-   "title": "Domande e risposte",
+   "title": "Borneo: a night in the forest",
    "channel": "Sample Travels",
    "published_at": "2026-10-27T10:00:00+00:00",
-   "seconds": 2100,
-   "description": "Mappa e prezzi nel video.",
+   "seconds": 1518,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-005",
-   "title": "Patagonia: il trekking più bello",
+   "title": "Norway: chasing the aurora",
    "channel": "Sample Travels",
-   "published_at": "2026-10-11T10:00:00+00:00",
-   "seconds": 1680,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-10-20T10:00:00+00:00",
+   "seconds": 1396,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-006",
-   "title": "New York con poco",
+   "title": "The Dolomites hut to hut",
    "channel": "Sample Travels",
-   "published_at": "2026-09-27T10:00:00+00:00",
-   "seconds": 1200,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-10-09T10:00:00+00:00",
+   "seconds": 1838,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-007",
-   "title": "Giappone: 7 errori da evitare",
+   "title": "Rio: from the hills to the sea",
    "channel": "Sample Travels",
-   "published_at": "2026-09-11T10:00:00+00:00",
-   "seconds": 720,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-10-02T10:00:00+00:00",
+   "seconds": 1221,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-008",
-   "title": "Norvegia: caccia all'aurora",
+   "title": "Canada coast to coast",
    "channel": "Sample Travels",
-   "published_at": "2026-08-27T10:00:00+00:00",
-   "seconds": 1380,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-09-18T10:00:00+00:00",
+   "seconds": 2160,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-009",
-   "title": "Come preparo lo zaino",
+   "title": "Goat blocks the road",
    "channel": "Sample Travels",
-   "published_at": "2026-08-11T10:00:00+00:00",
-   "seconds": 660,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-09-08T10:00:00+00:00",
+   "seconds": 30,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-010",
-   "title": "Quanto costa viaggiare un anno",
+   "title": "Seville in summer: a mistake",
    "channel": "Sample Travels",
-   "published_at": "2026-07-27T10:00:00+00:00",
-   "seconds": 780,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-09-03T10:00:00+00:00",
+   "seconds": 689,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-011",
-   "title": "Ramen: ne provo cinque in un giorno",
+   "title": "Wales, on foot",
    "channel": "Sample Travels",
-   "published_at": "2026-07-11T10:00:00+00:00",
-   "seconds": 900,
-   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "published_at": "2026-08-27T10:00:00+00:00",
+   "seconds": 1163,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-012",
-   "title": "Una notte in un capsule hotel",
+   "title": "Romania: castles and bears",
    "channel": "Sample Travels",
-   "published_at": "2026-06-27T10:00:00+00:00",
-   "seconds": 540,
-   "description": "Viaggio in Japan, con mappa e prezzi.",
+   "published_at": "2026-08-17T10:00:00+00:00",
+   "seconds": 1218,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-013",
-   "title": "Tokyo in 48 ore: cosa vedere davvero",
+   "title": "Night markets of Taipei",
    "channel": "Sample Travels",
-   "published_at": "2026-06-11T10:00:00+00:00",
-   "seconds": 1320,
-   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "published_at": "2026-08-03T10:00:00+00:00",
+   "seconds": 846,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-014",
-   "title": "Kyoto senza folla, all'alba",
+   "title": "Japan on a budget: 14 days, every cost",
    "channel": "Sample Travels",
-   "published_at": "2026-05-27T10:00:00+00:00",
-   "seconds": 1080,
-   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "published_at": "2026-07-22T10:00:00+00:00",
+   "seconds": 1573,
+   "description": "What I spent, day by day.",
    "tags": [
-    "viaggi"
+    "travel",
+    "budget"
    ]
   },
   {
    "id": "sample-015",
-   "title": "Mangiare a Osaka con 10 euro",
+   "title": "7 mistakes to avoid in Japan",
    "channel": "Sample Travels",
-   "published_at": "2026-05-11T10:00:00+00:00",
-   "seconds": 960,
-   "description": "Viaggio in Japan, con mappa e prezzi.",
+   "published_at": "2026-07-11T10:00:00+00:00",
+   "seconds": 778,
+   "description": "From trains to tipping.",
    "tags": [
-    "viaggi"
+    "travel",
+    "tips"
    ]
   },
   {
    "id": "sample-016",
-   "title": "Il treno più veloce del Giappone",
+   "title": "Five bowls of ramen in one day",
    "channel": "Sample Travels",
-   "published_at": "2026-04-27T10:00:00+00:00",
-   "seconds": 840,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-07-03T10:00:00+00:00",
+   "seconds": 907,
+   "description": "A food crawl through Tokyo, from Shinjuku to Ueno. Map and prices below.",
    "tags": [
-    "viaggi"
+    "food",
+    "ramen"
    ]
   },
   {
    "id": "sample-017",
-   "title": "Sicilia fuori stagione",
+   "title": "Dublin is expensive",
    "channel": "Sample Travels",
-   "published_at": "2026-04-11T10:00:00+00:00",
-   "seconds": 1260,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-06-28T10:00:00+00:00",
+   "seconds": 723,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
    ]
   },
   {
    "id": "sample-018",
-   "title": "Marrakech, la prima volta",
+   "title": "One night in a capsule hotel",
    "channel": "Sample Travels",
-   "published_at": "2026-03-27T10:00:00+00:00",
-   "seconds": 1140,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-06-23T10:00:00+00:00",
+   "seconds": 587,
+   "description": "Is it worth it? My first night in Japan, with prices and photos.",
    "tags": [
-    "viaggi"
+    "hotels"
    ]
   },
   {
    "id": "sample-019",
-   "title": "Dormo in un tempio sul monte Koya",
+   "title": "Tokyo in 48 hours",
    "channel": "Sample Travels",
-   "published_at": "2026-03-11T10:00:00+00:00",
-   "seconds": 1500,
-   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "published_at": "2026-06-16T10:00:00+00:00",
+   "seconds": 1358,
+   "description": "The route, hour by hour.",
    "tags": [
-    "viaggi"
+    "travel",
+    "japan"
    ]
   },
   {
    "id": "sample-020",
-   "title": "Giappone in 30 secondi",
+   "title": "Kyoto before the crowds",
    "channel": "Sample Travels",
-   "published_at": "2026-02-27T10:00:00+00:00",
-   "seconds": 30,
-   "description": "Mappa e prezzi nel video.",
+   "published_at": "2026-06-09T10:00:00+00:00",
+   "seconds": 1118,
+   "description": "Alarm at 4:30, and the temples are yours.",
    "tags": [
-    "viaggi"
+    "travel",
+    "temples"
    ]
   },
   {
    "id": "sample-021",
-   "title": "Hokkaido d'inverno",
+   "title": "Croatia out of the crowds",
    "channel": "Sample Travels",
-   "published_at": "2026-02-11T10:00:00+00:00",
-   "seconds": 1620,
-   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "published_at": "2026-06-04T10:00:00+00:00",
+   "seconds": 1114,
+   "description": "Map and prices in the video.",
    "tags": [
-    "viaggi"
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-022",
+   "title": "Eating in Osaka with 10 euros",
+   "channel": "Sample Travels",
+   "published_at": "2026-05-23T10:00:00+00:00",
+   "seconds": 997,
+   "description": "Street food in Dotonbori.",
+   "tags": [
+    "food",
+    "japan"
+   ]
+  },
+  {
+   "id": "sample-023",
+   "title": "The fastest train I have ever taken",
+   "channel": "Sample Travels",
+   "published_at": "2026-05-15T10:00:00+00:00",
+   "seconds": 860,
+   "description": "Riding the Shinkansen across Japan, from Tokyo to Hakata.",
+   "tags": [
+    "trains"
+   ]
+  },
+  {
+   "id": "sample-024",
+   "title": "Sleeping in a temple on Mount Koya",
+   "channel": "Sample Travels",
+   "published_at": "2026-05-10T10:00:00+00:00",
+   "seconds": 1507,
+   "description": "Two hours from Osaka, in the mountains of Japan. How to book is at the end.",
+   "tags": [
+    "hotels",
+    "temples"
+   ]
+  },
+  {
+   "id": "sample-025",
+   "title": "Namibia: the empty road",
+   "channel": "Sample Travels",
+   "published_at": "2026-04-27T10:00:00+00:00",
+   "seconds": 1698,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-026",
+   "title": "Sardinia by van",
+   "channel": "Sample Travels",
+   "published_at": "2026-04-16T10:00:00+00:00",
+   "seconds": 1481,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-027",
+   "title": "Matera at night",
+   "channel": "Sample Travels",
+   "published_at": "2026-04-08T10:00:00+00:00",
+   "seconds": 750,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-028",
+   "title": "Senegal: music and surf",
+   "channel": "Sample Travels",
+   "published_at": "2026-03-31T10:00:00+00:00",
+   "seconds": 1095,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-029",
+   "title": "The Ghan: Australia by train",
+   "channel": "Sample Travels",
+   "published_at": "2026-03-19T10:00:00+00:00",
+   "seconds": 1706,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-030",
+   "title": "Slovenia in one tank of fuel",
+   "channel": "Sample Travels",
+   "published_at": "2026-03-07T10:00:00+00:00",
+   "seconds": 1022,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-031",
+   "title": "The Mekong by slow boat",
+   "channel": "Sample Travels",
+   "published_at": "2026-02-27T10:00:00+00:00",
+   "seconds": 1586,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-032",
+   "title": "Cheap flights: what still works",
+   "channel": "Sample Travels",
+   "published_at": "2026-02-15T10:00:00+00:00",
+   "seconds": 915,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-033",
+   "title": "Living out of a bag: year one",
+   "channel": "Sample Travels",
+   "published_at": "2026-02-04T10:00:00+00:00",
+   "seconds": 1013,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-034",
+   "title": "Oaxaca and the day of the dead",
+   "channel": "Sample Travels",
+   "published_at": "2026-01-27T10:00:00+00:00",
+   "seconds": 1231,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-035",
+   "title": "Iceland: the full loop in a camper",
+   "channel": "Sample Travels",
+   "published_at": "2026-01-19T10:00:00+00:00",
+   "seconds": 1862,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-036",
+   "title": "Tasmania in autumn",
+   "channel": "Sample Travels",
+   "published_at": "2026-01-14T10:00:00+00:00",
+   "seconds": 1276,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-037",
+   "title": "Salt flats of Uyuni",
+   "channel": "Sample Travels",
+   "published_at": "2026-01-05T10:00:00+00:00",
+   "seconds": 1155,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-038",
+   "title": "Greenland by ferry",
+   "channel": "Sample Travels",
+   "published_at": "2025-12-23T10:00:00+00:00",
+   "seconds": 1693,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-039",
+   "title": "Lapland: a week at -30",
+   "channel": "Sample Travels",
+   "published_at": "2025-12-15T10:00:00+00:00",
+   "seconds": 1646,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-040",
+   "title": "Scotland: the North Coast 500",
+   "channel": "Sample Travels",
+   "published_at": "2025-12-06T10:00:00+00:00",
+   "seconds": 1809,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-041",
+   "title": "Bangkok street food, ranked",
+   "channel": "Sample Travels",
+   "published_at": "2025-11-26T10:00:00+00:00",
+   "seconds": 1263,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-042",
+   "title": "Crete: gorge and sea",
+   "channel": "Sample Travels",
+   "published_at": "2025-11-16T10:00:00+00:00",
+   "seconds": 1296,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-043",
+   "title": "Airport sprint",
+   "channel": "Sample Travels",
+   "published_at": "2025-11-10T10:00:00+00:00",
+   "seconds": 18,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-044",
+   "title": "London for free",
+   "channel": "Sample Travels",
+   "published_at": "2025-10-27T10:00:00+00:00",
+   "seconds": 1045,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-045",
+   "title": "Guatemala: the lake and the volcano",
+   "channel": "Sample Travels",
+   "published_at": "2025-10-22T10:00:00+00:00",
+   "seconds": 1411,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-046",
+   "title": "Sunset in 20 seconds",
+   "channel": "Sample Travels",
+   "published_at": "2025-10-11T10:00:00+00:00",
+   "seconds": 24,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-047",
+   "title": "New Zealand: the south, slowly",
+   "channel": "Sample Travels",
+   "published_at": "2025-10-05T10:00:00+00:00",
+   "seconds": 2127,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-048",
+   "title": "Varanasi at dawn",
+   "channel": "Sample Travels",
+   "published_at": "2025-09-27T10:00:00+00:00",
+   "seconds": 899,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-049",
+   "title": "Patagonia: the finest trek",
+   "channel": "Sample Travels",
+   "published_at": "2025-09-13T10:00:00+00:00",
+   "seconds": 1737,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-050",
+   "title": "A week on the Trans-Siberian",
+   "channel": "Sample Travels",
+   "published_at": "2025-09-06T10:00:00+00:00",
+   "seconds": 2001,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-051",
+   "title": "Sicily out of season",
+   "channel": "Sample Travels",
+   "published_at": "2025-08-28T10:00:00+00:00",
+   "seconds": 1302,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-052",
+   "title": "Colombia: the coffee road",
+   "channel": "Sample Travels",
+   "published_at": "2025-08-16T10:00:00+00:00",
+   "seconds": 1311,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-053",
+   "title": "Madagascar by taxi-brousse",
+   "channel": "Sample Travels",
+   "published_at": "2025-08-06T10:00:00+00:00",
+   "seconds": 1552,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-054",
+   "title": "Breakfast in Istanbul",
+   "channel": "Sample Travels",
+   "published_at": "2025-07-26T10:00:00+00:00",
+   "seconds": 30,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-055",
+   "title": "Kilimanjaro: seven days up",
+   "channel": "Sample Travels",
+   "published_at": "2025-07-13T10:00:00+00:00",
+   "seconds": 1933,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-056",
+   "title": "The Galapagos on a budget",
+   "channel": "Sample Travels",
+   "published_at": "2025-07-04T10:00:00+00:00",
+   "seconds": 1641,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-057",
+   "title": "Peru: the other Inca trail",
+   "channel": "Sample Travels",
+   "published_at": "2025-06-23T10:00:00+00:00",
+   "seconds": 1891,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-058",
+   "title": "Hanoi by scooter",
+   "channel": "Sample Travels",
+   "published_at": "2025-06-17T10:00:00+00:00",
+   "seconds": 954,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-059",
+   "title": "Zanzibar in the rain",
+   "channel": "Sample Travels",
+   "published_at": "2025-06-08T10:00:00+00:00",
+   "seconds": 880,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-060",
+   "title": "Bhutan, one week",
+   "channel": "Sample Travels",
+   "published_at": "2025-05-31T10:00:00+00:00",
+   "seconds": 1382,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-061",
+   "title": "Route 66, honestly",
+   "channel": "Sample Travels",
+   "published_at": "2025-05-20T10:00:00+00:00",
+   "seconds": 1977,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-062",
+   "title": "New York for less",
+   "channel": "Sample Travels",
+   "published_at": "2025-05-06T10:00:00+00:00",
+   "seconds": 1208,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-063",
+   "title": "My camera, after 200,000 km",
+   "channel": "Sample Travels",
+   "published_at": "2025-04-27T10:00:00+00:00",
+   "seconds": 762,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-064",
+   "title": "I missed the last ferry",
+   "channel": "Sample Travels",
+   "published_at": "2025-04-22T10:00:00+00:00",
+   "seconds": 835,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-065",
+   "title": "The Baltics in ten days",
+   "channel": "Sample Travels",
+   "published_at": "2025-04-15T10:00:00+00:00",
+   "seconds": 1604,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-066",
+   "title": "Seoul in three neighbourhoods",
+   "channel": "Sample Travels",
+   "published_at": "2025-04-03T10:00:00+00:00",
+   "seconds": 1176,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-067",
+   "title": "Alone or with friends?",
+   "channel": "Sample Travels",
+   "published_at": "2025-03-22T10:00:00+00:00",
+   "seconds": 647,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-068",
+   "title": "The Azores in the fog",
+   "channel": "Sample Travels",
+   "published_at": "2025-03-11T10:00:00+00:00",
+   "seconds": 1019,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-069",
+   "title": "Marrakech, the first time",
+   "channel": "Sample Travels",
+   "published_at": "2025-02-28T10:00:00+00:00",
+   "seconds": 1153,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-070",
+   "title": "The worst hotels of my life",
+   "channel": "Sample Travels",
+   "published_at": "2025-02-23T10:00:00+00:00",
+   "seconds": 1093,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-071",
+   "title": "Hokkaido in winter",
+   "channel": "Sample Travels",
+   "published_at": "2025-02-16T10:00:00+00:00",
+   "seconds": 1620,
+   "description": "Snow, crabs and hot springs in the north of Japan.",
+   "tags": [
+    "winter"
+   ]
+  },
+  {
+   "id": "sample-072",
+   "title": "Kyōto's quietest garden",
+   "channel": "Sample Travels",
+   "published_at": "2025-02-02T10:00:00+00:00",
+   "seconds": 716,
+   "description": "Moss, rain and nobody else.",
+   "tags": [
+    "gardens"
+   ]
+  },
+  {
+   "id": "sample-073",
+   "title": "Japan in 30 seconds",
+   "channel": "Sample Travels",
+   "published_at": "2025-01-24T10:00:00+00:00",
+   "seconds": 30,
+   "description": "The short version.",
+   "tags": [
+    "shorts"
+   ]
+  },
+  {
+   "id": "sample-074",
+   "title": "The Atacama at night",
+   "channel": "Sample Travels",
+   "published_at": "2025-01-18T10:00:00+00:00",
+   "seconds": 925,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-075",
+   "title": "Tokyo crossing at midnight",
+   "channel": "Sample Travels",
+   "published_at": "2025-01-07T10:00:00+00:00",
+   "seconds": 36,
+   "description": "Sound on.",
+   "tags": [
+    "shorts"
+   ]
+  },
+  {
+   "id": "sample-076",
+   "title": "I tried to live without English for a week",
+   "channel": "Sample Travels",
+   "published_at": "2024-12-30T10:00:00+00:00",
+   "seconds": 1295,
+   "description": "Seven days in rural Japan with a phrasebook and no signal.",
+   "tags": [
+    "language"
+   ]
+  },
+  {
+   "id": "sample-077",
+   "title": "Wadi Rum under the stars",
+   "channel": "Sample Travels",
+   "published_at": "2024-12-25T10:00:00+00:00",
+   "seconds": 776,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-078",
+   "title": "Naples, pizza by pizza",
+   "channel": "Sample Travels",
+   "published_at": "2024-12-17T10:00:00+00:00",
+   "seconds": 970,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-079",
+   "title": "Corsica: the GR20",
+   "channel": "Sample Travels",
+   "published_at": "2024-12-03T10:00:00+00:00",
+   "seconds": 2001,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-080",
+   "title": "Quito, breathless",
+   "channel": "Sample Travels",
+   "published_at": "2024-11-20T10:00:00+00:00",
+   "seconds": 829,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-081",
+   "title": "Krakow and the salt mine",
+   "channel": "Sample Travels",
+   "published_at": "2024-11-08T10:00:00+00:00",
+   "seconds": 958,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-082",
+   "title": "Cuba in a shared taxi",
+   "channel": "Sample Travels",
+   "published_at": "2024-10-26T10:00:00+00:00",
+   "seconds": 1348,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-083",
+   "title": "Costa Rica with binoculars",
+   "channel": "Sample Travels",
+   "published_at": "2024-10-21T10:00:00+00:00",
+   "seconds": 1145,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-084",
+   "title": "Three days in Lisbon",
+   "channel": "Sample Travels",
+   "published_at": "2024-10-16T10:00:00+00:00",
+   "seconds": 1064,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-085",
+   "title": "Storm over Patagonia",
+   "channel": "Sample Travels",
+   "published_at": "2024-10-02T10:00:00+00:00",
+   "seconds": 42,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-086",
+   "title": "Getting robbed in Barcelona",
+   "channel": "Sample Travels",
+   "published_at": "2024-09-26T10:00:00+00:00",
+   "seconds": 691,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-087",
+   "title": "Mexico City: where to start",
+   "channel": "Sample Travels",
+   "published_at": "2024-09-13T10:00:00+00:00",
+   "seconds": 1315,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-088",
+   "title": "Easter Island",
+   "channel": "Sample Travels",
+   "published_at": "2024-09-04T10:00:00+00:00",
+   "seconds": 1358,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-089",
+   "title": "Albania: the last quiet coast",
+   "channel": "Sample Travels",
+   "published_at": "2024-08-28T10:00:00+00:00",
+   "seconds": 1322,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-090",
+   "title": "Chicago architecture walk",
+   "channel": "Sample Travels",
+   "published_at": "2024-08-18T10:00:00+00:00",
+   "seconds": 845,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-091",
+   "title": "How I film alone",
+   "channel": "Sample Travels",
+   "published_at": "2024-08-05T10:00:00+00:00",
+   "seconds": 897,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-092",
+   "title": "Kyrgyzstan on horseback",
+   "channel": "Sample Travels",
+   "published_at": "2024-07-31T10:00:00+00:00",
+   "seconds": 1639,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-093",
+   "title": "Budapest baths, compared",
+   "channel": "Sample Travels",
+   "published_at": "2024-07-21T10:00:00+00:00",
+   "seconds": 892,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-094",
+   "title": "Granada for free",
+   "channel": "Sample Travels",
+   "published_at": "2024-07-15T10:00:00+00:00",
+   "seconds": 785,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-095",
+   "title": "Cape Town in five hikes",
+   "channel": "Sample Travels",
+   "published_at": "2024-07-02T10:00:00+00:00",
+   "seconds": 1289,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-096",
+   "title": "Alaska: the ferry nobody takes",
+   "channel": "Sample Travels",
+   "published_at": "2024-06-21T10:00:00+00:00",
+   "seconds": 1513,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-097",
+   "title": "Learning a language on the road",
+   "channel": "Sample Travels",
+   "published_at": "2024-06-12T10:00:00+00:00",
+   "seconds": 864,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-098",
+   "title": "The Canaries on foot",
+   "channel": "Sample Travels",
+   "published_at": "2024-06-04T10:00:00+00:00",
+   "seconds": 1188,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-099",
+   "title": "New Orleans in three meals",
+   "channel": "Sample Travels",
+   "published_at": "2024-05-23T10:00:00+00:00",
+   "seconds": 1014,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-100",
+   "title": "Travel insurance, explained",
+   "channel": "Sample Travels",
+   "published_at": "2024-05-12T10:00:00+00:00",
+   "seconds": 546,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-101",
+   "title": "Ethiopia: the salt desert",
+   "channel": "Sample Travels",
+   "published_at": "2024-05-06T10:00:00+00:00",
+   "seconds": 1567,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-102",
+   "title": "Bali beyond the beach",
+   "channel": "Sample Travels",
+   "published_at": "2024-04-22T10:00:00+00:00",
+   "seconds": 1251,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-103",
+   "title": "Sri Lanka by the blue train",
+   "channel": "Sample Travels",
+   "published_at": "2024-04-12T10:00:00+00:00",
+   "seconds": 1172,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-104",
+   "title": "Cappadocia without a balloon",
+   "channel": "Sample Travels",
+   "published_at": "2024-04-01T10:00:00+00:00",
+   "seconds": 806,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-105",
+   "title": "Buenos Aires in a week",
+   "channel": "Sample Travels",
+   "published_at": "2024-03-20T10:00:00+00:00",
+   "seconds": 1444,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-106",
+   "title": "Hawaii without a car",
+   "channel": "Sample Travels",
+   "published_at": "2024-03-12T10:00:00+00:00",
+   "seconds": 1120,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-107",
+   "title": "Questions and answers",
+   "channel": "Sample Travels",
+   "published_at": "2024-03-03T10:00:00+00:00",
+   "seconds": 2159,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-108",
+   "title": "Ladakh: roads at 5,000 metres",
+   "channel": "Sample Travels",
+   "published_at": "2024-02-20T10:00:00+00:00",
+   "seconds": 1767,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-109",
+   "title": "Istanbul from two continents",
+   "channel": "Sample Travels",
+   "published_at": "2024-02-14T10:00:00+00:00",
+   "seconds": 1131,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-110",
+   "title": "Best view in Madeira",
+   "channel": "Sample Travels",
+   "published_at": "2024-02-01T10:00:00+00:00",
+   "seconds": 36,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-111",
+   "title": "Komodo: walking with dragons",
+   "channel": "Sample Travels",
+   "published_at": "2024-01-25T10:00:00+00:00",
+   "seconds": 1103,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-112",
+   "title": "Petra, all of it",
+   "channel": "Sample Travels",
+   "published_at": "2024-01-18T10:00:00+00:00",
+   "seconds": 1211,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-113",
+   "title": "Cape Verde, island by island",
+   "channel": "Sample Travels",
+   "published_at": "2024-01-11T10:00:00+00:00",
+   "seconds": 1340,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-114",
+   "title": "Helsinki in the dark",
+   "channel": "Sample Travels",
+   "published_at": "2023-12-30T10:00:00+00:00",
+   "seconds": 715,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-115",
+   "title": "Berlin with no plan",
+   "channel": "Sample Travels",
+   "published_at": "2023-12-20T10:00:00+00:00",
+   "seconds": 1096,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-116",
+   "title": "Nepal: ten days to base camp",
+   "channel": "Sample Travels",
+   "published_at": "2023-12-07T10:00:00+00:00",
+   "seconds": 2097,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-117",
+   "title": "How I pack my bag",
+   "channel": "Sample Travels",
+   "published_at": "2023-12-02T10:00:00+00:00",
+   "seconds": 705,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-118",
+   "title": "Cycling the islands of the Inland Sea",
+   "channel": "Sample Travels",
+   "published_at": "2023-11-25T10:00:00+00:00",
+   "seconds": 1440,
+   "description": "The Shimanami Kaido, 70 km of bridges.",
+   "tags": [
+    "cycling",
+    "japan"
+   ]
+  },
+  {
+   "id": "sample-119",
+   "title": "Is the rail pass still worth it?",
+   "channel": "Sample Travels",
+   "published_at": "2023-11-16T10:00:00+00:00",
+   "seconds": 787,
+   "description": "I did the maths for three routes in Japan.",
+   "tags": [
+    "trains",
+    "budget"
+   ]
+  },
+  {
+   "id": "sample-120",
+   "title": "What I pack for two weeks",
+   "channel": "Sample Travels",
+   "published_at": "2023-11-03T10:00:00+00:00",
+   "seconds": 607,
+   "description": "The same bag I took to Japan and Peru.",
+   "tags": [
+    "packing"
+   ]
+  },
+  {
+   "id": "sample-121",
+   "title": "The Amazon by hammock boat",
+   "channel": "Sample Travels",
+   "published_at": "2023-10-22T10:00:00+00:00",
+   "seconds": 2030,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-122",
+   "title": "Fiji beyond the resort",
+   "channel": "Sample Travels",
+   "published_at": "2023-10-08T10:00:00+00:00",
+   "seconds": 1050,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-123",
+   "title": "Cairo for beginners",
+   "channel": "Sample Travels",
+   "published_at": "2023-09-25T10:00:00+00:00",
+   "seconds": 1144,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-124",
+   "title": "The Faroe Islands",
+   "channel": "Sample Travels",
+   "published_at": "2023-09-12T10:00:00+00:00",
+   "seconds": 1395,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-125",
+   "title": "Basque Country: eating well",
+   "channel": "Sample Travels",
+   "published_at": "2023-09-01T10:00:00+00:00",
+   "seconds": 1254,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-126",
+   "title": "The desert of Oman",
+   "channel": "Sample Travels",
+   "published_at": "2023-08-23T10:00:00+00:00",
+   "seconds": 1462,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-127",
+   "title": "What a year of travel costs",
+   "channel": "Sample Travels",
+   "published_at": "2023-08-15T10:00:00+00:00",
+   "seconds": 829,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-128",
+   "title": "Porto and the Douro by train",
+   "channel": "Sample Travels",
+   "published_at": "2023-08-08T10:00:00+00:00",
+   "seconds": 1135,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-129",
+   "title": "Angkor at sunrise",
+   "channel": "Sample Travels",
+   "published_at": "2023-08-03T10:00:00+00:00",
+   "seconds": 1063,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-130",
+   "title": "Athens in a long weekend",
+   "channel": "Sample Travels",
+   "published_at": "2023-07-29T10:00:00+00:00",
+   "seconds": 999,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-131",
+   "title": "The Camino, last 100 km",
+   "channel": "Sample Travels",
+   "published_at": "2023-07-19T10:00:00+00:00",
+   "seconds": 1774,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-132",
+   "title": "La Paz by cable car",
+   "channel": "Sample Travels",
+   "published_at": "2023-07-07T10:00:00+00:00",
+   "seconds": 770,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-133",
+   "title": "Georgia: wine and mountains",
+   "channel": "Sample Travels",
+   "published_at": "2023-06-23T10:00:00+00:00",
+   "seconds": 1339,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-134",
+   "title": "The Nile by felucca",
+   "channel": "Sample Travels",
+   "published_at": "2023-06-10T10:00:00+00:00",
+   "seconds": 1070,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sample-135",
+   "title": "Samarkand and the Silk Road",
+   "channel": "Sample Travels",
+   "published_at": "2023-05-29T10:00:00+00:00",
+   "seconds": 1479,
+   "description": "Map and prices in the video.",
+   "tags": [
+    "travel"
    ]
   }
  ]

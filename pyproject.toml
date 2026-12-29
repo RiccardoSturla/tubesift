@@ -30,11 +30,7 @@ convention = "google"
 
 [tool.mypy]
 strict = true
-files = ["src", "tests", "app.py"]
-
-[[tool.mypy.overrides]]
-module = "pandas"
-ignore_missing_imports = true
+files = ["src", "tests", "app.py", "ui", "site/build.py"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

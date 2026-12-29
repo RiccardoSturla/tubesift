@@ -1,0 +1,27 @@
+:host { display: block; }
+.sieve { position: relative; }
+svg { display: block; width: 100%; overflow: visible; }
+circle {
+  fill: #8f1218;
+  stroke: transparent;
+  transition: r 0.35s cubic-bezier(0.3, 1.5, 0.6, 1), fill 0.2s;
+}
+circle.kept { fill: #fff; }
+circle.dropped { fill: #8f1218; stroke: #fff; stroke-width: 1.5; }
+circle.over { stroke: #fff; stroke-width: 2; }
+.tip {
+  position: absolute;
+  z-index: 5;
+  max-width: 260px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #1c1012;
+  color: #fff;
+  font: 500 13px/1.35 var(--st-font);
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - 12px));
+}
+.tip[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  circle { transition: none; }
+}

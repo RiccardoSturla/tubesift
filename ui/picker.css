@@ -1,0 +1,96 @@
+:host { display: block; }
+* { box-sizing: border-box; min-width: 0; }
+.all { display: flex; gap: 18px; margin: 0 0 14px; font: 500 15px/1.4 var(--st-font); }
+.all button {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--st-text-color);
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--st-border-color);
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.all button:hover { text-decoration-color: currentColor; }
+.all button:disabled { opacity: 0.45; cursor: default; text-decoration: none; }
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 28px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+li {
+  position: relative;
+  color: var(--st-text-color);
+  font: 400 14px/1.45 var(--st-font);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 270px;
+}
+label { display: block; cursor: pointer; }
+input { position: absolute; opacity: 0; pointer-events: none; }
+.image {
+  display: block;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--st-secondary-background-color);
+}
+.image img, .image svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.length {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: rgb(20 10 12 / 0.82);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.tick {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: rgb(20 10 12 / 0.45);
+}
+.tick svg { width: 16px; height: 16px; opacity: 0; }
+input:checked ~ .image .tick { background: #d3222a; }
+input:checked ~ .image .tick svg { opacity: 1; }
+input:not(:checked) ~ .image img, input:not(:checked) ~ .image > svg { filter: grayscale(1); opacity: 0.4; }
+input:not(:checked) ~ .title { opacity: 0.6; text-decoration: line-through; text-decoration-thickness: 1px; }
+input:focus-visible ~ .image { outline: 3px solid var(--st-text-color); outline-offset: -3px; }
+.title {
+  display: block;
+  margin-top: 10px;
+  font: 600 17px/1.28 var(--st-heading-font);
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+p { margin: 5px 0 0; overflow-wrap: anywhere; }
+.facts { opacity: 0.78; }
+mark { padding: 0 2px; margin: 0 -2px; border-radius: 3px; background: color-mix(in srgb, var(--st-primary-color) 24%, transparent); color: inherit; }
+a { color: inherit; text-underline-offset: 3px; }
+@media (max-width: 520px) {
+  ul { gap: 20px; }
+  li {
+    display: grid;
+    grid-template: auto 1fr / 132px 1fr;
+    column-gap: 14px;
+    contain-intrinsic-size: auto 90px;
+  }
+  label { display: contents; }
+  .image { grid-row: 1 / 3; align-self: start; }
+  .title { margin-top: 0; font-size: 16px; }
+  .more { grid-column: 2; }
+}

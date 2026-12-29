@@ -3,3 +3,35 @@ gatherUsageStats = false
 
 [client]
 toolbarMode = "minimal"
+
+[theme]
+font = "Figtree, sans-serif"
+headingFont = "Gabarito, sans-serif"
+baseFontSize = 16
+baseRadius = "10px"
+
+[[theme.fontFaces]]
+family = "Figtree"
+url = "https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@6.0.0/files/figtree-latin-wght-normal.woff2"
+weight = "300 900"
+
+[[theme.fontFaces]]
+family = "Gabarito"
+url = "https://cdn.jsdelivr.net/npm/@fontsource-variable/gabarito@6.0.0/files/gabarito-latin-wght-normal.woff2"
+weight = "400 900"
+
+[theme.light]
+primaryColor = "#C81E26"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F1F1"
+textColor = "#1C1012"
+borderColor = "#DCCFCF"
+linkColor = "#B0171F"
+
+[theme.dark]
+primaryColor = "#E0343B"
+backgroundColor = "#171011"
+secondaryBackgroundColor = "#261B1D"
+textColor = "#F7EFEF"
+borderColor = "#4A393B"
+linkColor = "#FF9A97"

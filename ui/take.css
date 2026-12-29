@@ -1,0 +1,25 @@
+:host { display: block; }
+.take { display: grid; gap: 8px; }
+button {
+  width: 100%;
+  min-height: 52px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--st-primary-color);
+  color: #fff;
+  font: 600 17px/1.25 var(--st-heading-font);
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.1); }
+button:active { transform: translateY(1px); }
+button:focus-visible { outline: 3px solid var(--st-primary-color); outline-offset: 3px; }
+button.done { background: #1d7a4c; }
+button.save {
+  min-height: 44px;
+  border: 1px solid var(--st-border-color);
+  background: transparent;
+  color: var(--st-text-color);
+  font: 500 15px/1.25 var(--st-font);
+}
+button.save:hover { filter: none; border-color: currentColor; }
