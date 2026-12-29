@@ -12,8 +12,12 @@ dist/
 # Results saved with --output in the project folder
 /*.csv
 /*.json
+!/sample.json
 /*.txt
 /output/
+
+# Web app
+/_site/
 
 # Editors
 .vscode/

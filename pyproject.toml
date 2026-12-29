@@ -30,11 +30,16 @@ convention = "google"
 
 [tool.mypy]
 strict = true
-files = ["src", "tests"]
+files = ["src", "tests", "app.py"]
+
+[[tool.mypy.overrides]]
+module = "pandas"
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 filterwarnings = ["error"]
 
 [dependency-groups]
-dev = ["mypy>=1.18", "pytest>=8.4", "ruff>=0.14"]
+app = ["streamlit>=1.69"]
+dev = [{ include-group = "app" }, "mypy>=1.18", "pytest>=8.4", "ruff>=0.14"]

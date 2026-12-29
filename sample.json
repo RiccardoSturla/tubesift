@@ -1,0 +1,247 @@
+{
+ "read_at": "2026-12-29T00:00:00+00:00",
+ "videos": [
+  {
+   "id": "sample-000",
+   "title": "Un tramonto in 20 secondi",
+   "channel": "Sample Travels",
+   "published_at": "2026-12-27T10:00:00+00:00",
+   "seconds": 24,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-001",
+   "title": "Tre giorni a Lisbona",
+   "channel": "Sample Travels",
+   "published_at": "2026-12-11T10:00:00+00:00",
+   "seconds": 1020,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-002",
+   "title": "Islanda: il giro completo in camper",
+   "channel": "Sample Travels",
+   "published_at": "2026-11-27T10:00:00+00:00",
+   "seconds": 1860,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-003",
+   "title": "Il deserto dell'Oman",
+   "channel": "Sample Travels",
+   "published_at": "2026-11-11T10:00:00+00:00",
+   "seconds": 1440,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-004",
+   "title": "Domande e risposte",
+   "channel": "Sample Travels",
+   "published_at": "2026-10-27T10:00:00+00:00",
+   "seconds": 2100,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-005",
+   "title": "Patagonia: il trekking più bello",
+   "channel": "Sample Travels",
+   "published_at": "2026-10-11T10:00:00+00:00",
+   "seconds": 1680,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-006",
+   "title": "New York con poco",
+   "channel": "Sample Travels",
+   "published_at": "2026-09-27T10:00:00+00:00",
+   "seconds": 1200,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-007",
+   "title": "Giappone: 7 errori da evitare",
+   "channel": "Sample Travels",
+   "published_at": "2026-09-11T10:00:00+00:00",
+   "seconds": 720,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-008",
+   "title": "Norvegia: caccia all'aurora",
+   "channel": "Sample Travels",
+   "published_at": "2026-08-27T10:00:00+00:00",
+   "seconds": 1380,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-009",
+   "title": "Come preparo lo zaino",
+   "channel": "Sample Travels",
+   "published_at": "2026-08-11T10:00:00+00:00",
+   "seconds": 660,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-010",
+   "title": "Quanto costa viaggiare un anno",
+   "channel": "Sample Travels",
+   "published_at": "2026-07-27T10:00:00+00:00",
+   "seconds": 780,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-011",
+   "title": "Ramen: ne provo cinque in un giorno",
+   "channel": "Sample Travels",
+   "published_at": "2026-07-11T10:00:00+00:00",
+   "seconds": 900,
+   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-012",
+   "title": "Una notte in un capsule hotel",
+   "channel": "Sample Travels",
+   "published_at": "2026-06-27T10:00:00+00:00",
+   "seconds": 540,
+   "description": "Viaggio in Japan, con mappa e prezzi.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-013",
+   "title": "Tokyo in 48 ore: cosa vedere davvero",
+   "channel": "Sample Travels",
+   "published_at": "2026-06-11T10:00:00+00:00",
+   "seconds": 1320,
+   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-014",
+   "title": "Kyoto senza folla, all'alba",
+   "channel": "Sample Travels",
+   "published_at": "2026-05-27T10:00:00+00:00",
+   "seconds": 1080,
+   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-015",
+   "title": "Mangiare a Osaka con 10 euro",
+   "channel": "Sample Travels",
+   "published_at": "2026-05-11T10:00:00+00:00",
+   "seconds": 960,
+   "description": "Viaggio in Japan, con mappa e prezzi.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-016",
+   "title": "Il treno più veloce del Giappone",
+   "channel": "Sample Travels",
+   "published_at": "2026-04-27T10:00:00+00:00",
+   "seconds": 840,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-017",
+   "title": "Sicilia fuori stagione",
+   "channel": "Sample Travels",
+   "published_at": "2026-04-11T10:00:00+00:00",
+   "seconds": 1260,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-018",
+   "title": "Marrakech, la prima volta",
+   "channel": "Sample Travels",
+   "published_at": "2026-03-27T10:00:00+00:00",
+   "seconds": 1140,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-019",
+   "title": "Dormo in un tempio sul monte Koya",
+   "channel": "Sample Travels",
+   "published_at": "2026-03-11T10:00:00+00:00",
+   "seconds": 1500,
+   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-020",
+   "title": "Giappone in 30 secondi",
+   "channel": "Sample Travels",
+   "published_at": "2026-02-27T10:00:00+00:00",
+   "seconds": 30,
+   "description": "Mappa e prezzi nel video.",
+   "tags": [
+    "viaggi"
+   ]
+  },
+  {
+   "id": "sample-021",
+   "title": "Hokkaido d'inverno",
+   "channel": "Sample Travels",
+   "published_at": "2026-02-11T10:00:00+00:00",
+   "seconds": 1620,
+   "description": "Viaggio in Giappone, con mappa e prezzi.",
+   "tags": [
+    "viaggi"
+   ]
+  }
+ ]
+}
