@@ -12,6 +12,18 @@ I was looking for things to see in Japan, and I wanted to start from the places 
 
 tubesift does that part. It reads the whole channel, keeps the videos on the topic and groups the links by how many a free notebook can hold. After that, I can ask the notebook where he went and what he recommends. It works with any channel and any topic.
 
+## Web app
+
+**[Open tubesift in the browser](https://riccardosturla.github.io/tubesift/)**, with nothing to install. The example works without a key. To search any channel, paste your own key: it goes from your browser to YouTube, and nowhere else.
+
+![The web app, with the videos found and the links to copy](docs/app.png)
+
+It is a [Streamlit](https://streamlit.io) app that uses the same code as the command line. You can untick the videos that you do not want before copying the links. To run it on your computer:
+
+```console
+uv run --env-file .env streamlit run app.py
+```
+
 ## Set up
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/).
@@ -61,6 +73,8 @@ Then open a notebook, add a source, choose YouTube and paste the links.
 - **It reads the channel's uploads playlist instead of searching it.** The playlist is complete. It is also cheap: a channel with 1,000 videos takes 41 requests out of the [10,000 free ones a day](https://developers.google.com/youtube/v3/determine_quota_cost), while searches have a separate limit of 100 a day.
 - **It matches whole words in titles and tags**, ignoring case and accents. `rome` does not find `Jerome`, and `kyoto` finds `Kyōto`. The CSV says which word selected each video and where.
 - **Descriptions are searched only with `--descriptions`.** Some channels need it: Balini often writes "giappone" or "japan" in the description and not in the title. Others repeat the same links under every video, which brings in videos about something else. The CSV column `found_in` shows which videos to check.
+- **The web app has no server.** [stlite](https://github.com/whitphx/stlite) runs Streamlit inside the browser, so GitHub Pages can host it, it never goes to sleep, and nobody else sees your key. The price is a slower start, while the browser downloads Python.
+- **The example is renewed every week.** YouTube allows keeping its data for 30 days, so a scheduled workflow reads the channel again, and the app stops showing an example older than that. The videos are published with the site and never committed.
 
 ## Limits
 
