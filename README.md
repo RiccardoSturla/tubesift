@@ -14,11 +14,13 @@ tubesift does that part. It reads the whole channel, keeps the videos on the top
 
 ## Web app
 
-**[Open tubesift in the browser](https://riccardosturla.github.io/tubesift/)**, with nothing to install. The example works without a key. To search any channel, paste your own key: it goes from your browser to YouTube, and nowhere else.
+**[Open tubesift in the browser](https://riccardosturla.github.io/tubesift/)**, with nothing to install. The example works without a key. To read any channel, paste your own key: it goes from your browser to YouTube, and nowhere else.
 
-![The web app, with the videos found and the links to copy](docs/app.png)
+![The web app: a red band where every hole is a video, the filters, and the videos found](docs/app.png)
 
-It is a [Streamlit](https://streamlit.io) app that uses the same code as the command line. You can untick the videos that you do not want before copying the links. To run it on your computer:
+Every hole in the red band is a video of the channel, and the white ones are about your topic. Each card shows the word that was found and where. Leave out the videos that you do not want, then copy the links of each notebook with one click.
+
+It is a [Streamlit](https://streamlit.io) app that uses the same code as the command line. To run it on your computer:
 
 ```console
 uv run --env-file .env streamlit run app.py
@@ -73,7 +75,8 @@ Then open a notebook, add a source, choose YouTube and paste the links.
 - **It reads the channel's uploads playlist instead of searching it.** The playlist is complete. It is also cheap: a channel with 1,000 videos takes 41 requests out of the [10,000 free ones a day](https://developers.google.com/youtube/v3/determine_quota_cost), while searches have a separate limit of 100 a day.
 - **It matches whole words in titles and tags**, ignoring case and accents. `rome` does not find `Jerome`, and `kyoto` finds `Kyōto`. The CSV says which word selected each video and where.
 - **Descriptions are searched only with `--descriptions`.** Some channels need it: Balini often writes "giappone" or "japan" in the description and not in the title. Others repeat the same links under every video, which brings in videos about something else. The CSV column `found_in` shows which videos to check.
-- **The web app has no server.** [stlite](https://github.com/whitphx/stlite) runs Streamlit inside the browser, so GitHub Pages can host it, it never goes to sleep, and nobody else sees your key. The price is a slower start, while the browser downloads Python.
+- **The web app has no server.** [stlite](https://github.com/whitphx/stlite) runs Streamlit inside the browser, so GitHub Pages can host it, it never goes to sleep, and nobody else sees your key. The price is a slower start: the first visit downloads Python, and the next ones take about ten seconds.
+- **The band, the cards and the copy buttons are Streamlit components**, in [`ui/`](ui): a little JavaScript for what the built-in widgets do not do. The cards keep the choices in the browser and tell Python about them, so quick clicks never wait. All the rest is plain Streamlit, with a light and a dark theme.
 - **The example is renewed every week.** YouTube allows keeping its data for 30 days, so a scheduled workflow reads the channel again, and the app stops showing an example older than that. The videos are published with the site and never committed.
 
 ## Limits
@@ -93,3 +96,10 @@ uv run mypy
 ```
 
 The tests use a fake YouTube, so they need no key and no network.
+
+To see the site as GitHub Pages will show it:
+
+```console
+uv run python site/build.py
+uv run python -m http.server -d _site
+```
