@@ -131,3 +131,10 @@ def test_parse_duration() -> None:
     assert parse_duration("P0D") == timedelta()
     with pytest.raises(ValueError, match="not a duration"):
         parse_duration("10 minutes")
+
+
+def test_a_channel_reports_its_progress() -> None:
+    steps: list[tuple[int, int]] = []
+    youtube = FakeYouTube([video(number) for number in range(120)])
+    client(youtube).channel_videos("known", lambda done, total: steps.append((done, total)))
+    assert steps == [(0, 120), (50, 120), (100, 120)]

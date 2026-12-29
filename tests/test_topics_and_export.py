@@ -8,7 +8,7 @@ import pytest
 from tubesift import cli
 from tubesift.export import render
 from tubesift.models import Video
-from tubesift.topics import Match, match_topic
+from tubesift.topics import Match, highlight, match_topic
 from tubesift.youtube import YouTubeClient
 
 
@@ -84,3 +84,24 @@ def test_command_line_without_a_key(
     monkeypatch.delenv(cli.KEY_VARIABLE, raising=False)
     assert cli.main(["search", "japan"]) == 2
     assert cli.KEY_VARIABLE in capsys.readouterr().err
+
+
+@pytest.mark.parametrize(
+    ("text", "term", "parts"),
+    [
+        ("Una notte a Kyōto, da soli", "kyoto", ("Una notte a ", "Kyōto", ", da soli")),
+        ("Perche\u0301 il Giappone", "perché", ("", "Perche\u0301", " il Giappone")),
+        ("Große Straße", "strasse", ("Große ", "Straße", "")),
+        ("New  York", "new york", ("", "New  York", "")),
+    ],
+)
+def test_highlight_keeps_the_text_as_it_is_written(
+    text: str, term: str, parts: tuple[str, str, str]
+) -> None:
+    assert highlight(text, term) == parts
+
+
+def test_highlight_shortens_long_texts_at_a_space() -> None:
+    before, hit, after = highlight("one two three Japan four five six", "japan", 10) or ("",) * 3
+    assert (before, hit, after) == ("…three ", "Japan", " four…")
+    assert highlight("Peru", "japan") is None

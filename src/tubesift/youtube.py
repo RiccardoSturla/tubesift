@@ -1,7 +1,7 @@
 """A small client for the parts of the YouTube Data API v3 that tubesift needs."""
 
 import re
-from collections.abc import Iterable, Iterator
+from collections.abc import Callable, Iterable, Iterator
 from datetime import datetime, timedelta
 from itertools import batched
 from typing import Any
@@ -64,8 +64,13 @@ class YouTubeClient:
             transport=transport,
         )
 
-    def channel_videos(self, channel: str) -> list[Video]:
-        """Return every public video of a channel, newest first."""
+    def channel_videos(
+        self, channel: str, on_progress: Callable[[int, int], None] | None = None
+    ) -> list[Video]:
+        """Return every public video of a channel, newest first.
+
+        ``on_progress`` receives how many videos were read, and how many there are.
+        """
         found = self._get("channels", part="contentDetails", **channel_filter(channel))
         if not found.get("items"):
             raise YouTubeError(f"No channel found for {channel!r}. Check the handle.")
@@ -73,7 +78,8 @@ class YouTubeClient:
         # while the search endpoint stops at a few hundred results.
         uploads = found["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
         items = self._pages("playlistItems", part="contentDetails", playlistId=uploads)
-        return self._videos(item["contentDetails"]["videoId"] for item in items)
+        ids = [item["contentDetails"]["videoId"] for item in items]
+        return self._videos(ids, on_progress)
 
     def search(self, query: str, limit: int = PAGE_SIZE) -> list[Video]:
         """Return up to ``limit`` videos from all of YouTube, most relevant first."""
@@ -84,9 +90,14 @@ class YouTubeClient:
                 break
         return self._videos(ids)
 
-    def _videos(self, ids: Iterable[str]) -> list[Video]:
+    def _videos(
+        self, ids: Iterable[str], on_progress: Callable[[int, int], None] | None = None
+    ) -> list[Video]:
         videos = []
-        for batch in batched(dict.fromkeys(ids), PAGE_SIZE):
+        unique = list(dict.fromkeys(ids))
+        for number, batch in enumerate(batched(unique, PAGE_SIZE)):
+            if on_progress:
+                on_progress(number * PAGE_SIZE, len(unique))
             answer = self._get("videos", part="snippet,contentDetails,status", id=",".join(batch))
             videos += [_to_video(item) for item in answer.get("items", []) if _is_watchable(item)]
         return videos
